@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ktt-fishing",
+          "appId": "1:521847120282:android:dfabe456f20588d73b5a23",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ktt-fishing",
+          "configurations": {
+            "android": "1:521847120282:android:dfabe456f20588d73b5a23",
+            "ios": "1:521847120282:ios:9af4149dea0478b33b5a23"
+          }
+        }
+      }
+    }
+  }
+}
