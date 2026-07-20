@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521847120282",
+    "project_id": "ktt-fishing",
+    "storage_bucket": "ktt-fishing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521847120282:android:dfabe456f20588d73b5a23",
+        "android_client_info": {
+          "package_name": "com.example.king_tide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEN6PIDiLofHhFTKnzOUv-80fYdgSZQW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
